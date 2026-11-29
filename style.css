@@ -1,0 +1,259 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf2f7;
+    color: #18304b;
+}
+
+/* Encabezado */
+
+header {
+    background: #123451;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 5px solid #15806a;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin-bottom: 0;
+    color: #d5e3ef;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Paneles */
+
+.panel {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px #00000012;
+}
+
+.panel h2 {
+    margin-top: 0;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #b8c9d9;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+input:focus {
+    outline: 2px solid #1764a0;
+}
+
+/* Botones */
+
+.botones {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+button {
+    flex: 1;
+    background: #1764a0;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: translateY(-3px);
+}
+
+.verde {
+    background: #15806a;
+}
+
+.gris {
+    background: #344b65;
+}
+
+/* Turno en atención */
+
+.ventanilla {
+    background: #123451;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.ventanilla h3 {
+    letter-spacing: 3px;
+}
+
+#turnoActual {
+    font-size: 60px;
+    color: #a7e5db;
+    margin: 15px;
+}
+
+#atencion {
+    font-size: 25px;
+}
+
+/* Tarjetas de estadísticas */
+
+.estadisticas {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.tarjeta {
+    background: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    border-top: 4px solid #1764a0;
+    box-shadow: 0 4px 10px #00000012;
+}
+
+.tarjeta p {
+    font-size: 14px;
+    color: #62748a;
+}
+
+.tarjeta h2 {
+    font-size: 35px;
+    margin: 10px 0;
+}
+
+#atendidos {
+    color: #15806a;
+}
+
+#pendientes {
+    color: #d18b20;
+}
+
+/* Barra de progreso */
+
+.progreso {
+    width: 100%;
+    height: 12px;
+    background: #dce5ed;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 30px;
+}
+
+#barra {
+    width: 0%;
+    height: 100%;
+    background: #15806a;
+    transition: 0.5s;
+}
+
+/* Tabla de turnos */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th {
+    background: #123451;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #dce4ec;
+}
+
+tr:nth-child(even) {
+    background: #f1f5f9;
+}
+
+tbody tr:hover {
+    background: #e6edf5;
+}
+
+.pendiente {
+    color: #b87b16;
+    font-weight: bold;
+}
+
+/* Mensaje del sistema */
+
+#mensaje {
+    text-align: center;
+    font-weight: bold;
+    color: #15806a;
+    margin-top: 20px;
+}
+
+/* Pie de página */
+
+footer {
+    background: #123451;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 700px) {
+
+    .estadisticas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .botones {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 12px;
+    }
+}

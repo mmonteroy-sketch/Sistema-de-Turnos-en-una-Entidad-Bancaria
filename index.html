@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Finanzas Seguras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Banco Finanzas Seguras</h1>
+        <p>Sistema de Gestión de Turnos</p>
+    </header>
+
+    <main>
+
+        <section class="panel">
+            <h2>Registro de clientes</h2>
+
+            <label>Nombre del cliente:</label>
+
+            <input type="text" id="nombre"
+                placeholder="Ingrese el nombre del cliente">
+
+            <div class="botones">
+
+                <button onclick="asignarTurno()">
+                    Asignar turno
+                </button>
+
+                <button class="verde" onclick="atenderSiguiente()">
+                    Atender siguiente
+                </button>
+
+                <button class="gris" onclick="verEstadisticas()">
+                    Ver estadísticas del día
+                </button>
+
+            </div>
+        </section>
+
+        <section class="ventanilla">
+            <h3>VENTANILLA 01</h3>
+            <p>Turno en atención</p>
+            <h1 id="turnoActual">---</h1>
+            <h2 id="atencion">Esperando cliente</h2>
+        </section>
+
+        <h2>Estadísticas del día</h2>
+
+        <div class="estadisticas">
+
+            <div class="tarjeta">
+                <p>Turnos totales</p>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="tarjeta">
+                <p>Atendidos</p>
+                <h2 id="atendidos">0</h2>
+            </div>
+
+            <div class="tarjeta">
+                <p>Pendientes</p>
+                <h2 id="pendientes">0</h2>
+            </div>
+
+            <div class="tarjeta">
+                <p>Atención completada</p>
+                <h2 id="porcentaje">0%</h2>
+            </div>
+
+        </div>
+
+        <div class="progreso">
+            <div id="barra"></div>
+        </div>
+
+        <section class="panel">
+
+            <h2>Lista de turnos pendientes</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Número de turno</th>
+                        <th>Nombre del cliente</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+
+                <tbody id="tabla"></tbody>
+            </table>
+
+            <p id="mensaje"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Banco Finanzas Seguras | Sistema de Atención al Cliente
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
